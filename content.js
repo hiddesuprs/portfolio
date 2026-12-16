@@ -17,7 +17,7 @@ window.SITE = {
   "hero": null,
   "portrait": {
    "type": "image",
-   "src": "images/bbd7e64ec88c495fa858723acce167c2.jpg",
+   "src": "bbd7e64ec88c495fa858723acce167c2.jpg",
    "alt": "IMG_5730",
    "caption": ""
   }
@@ -25,7 +25,7 @@ window.SITE = {
  "about": {
   "photo": {
    "type": "image",
-   "src": "images/86d18d8738d2c53cf59fe56fed315902.jpg",
+   "src": "86d18d8738d2c53cf59fe56fed315902.jpg",
    "alt": "IMG_5755",
    "caption": ""
   },
@@ -63,7 +63,7 @@ window.SITE = {
    "lead": "Twee opdrachten: I-Product en Roadmap.",
    "cover": {
     "type": "image",
-    "src": "images/d8bf63995748c7aaa55d7133267ac061.jpg",
+    "src": "d8bf63995748c7aaa55d7133267ac061.jpg",
     "alt": "f3ea50b9-828f-43b3-b93c-a2d7634bf197",
     "caption": ""
    },
@@ -78,7 +78,7 @@ window.SITE = {
    "blurb": "Open Space: van standaard beeld naar sfeer.",
    "cover": {
     "type": "image",
-    "src": "images/a1d284590eff42d41ab16941635fd5ff.jpg",
+    "src": "a1d284590eff42d41ab16941635fd5ff.jpg",
     "alt": "IMG_6216",
     "caption": ""
    },
@@ -91,7 +91,7 @@ window.SITE = {
    "lead": "Drie opdrachten: Screens, Mixed Reality en Creative Technology.",
    "cover": {
     "type": "image",
-    "src": "images/1e86db8db6eaaf4d676fde22d36bbe6e.jpg",
+    "src": "1e86db8db6eaaf4d676fde22d36bbe6e.jpg",
     "alt": "WhatsApp Image 2026-12-08 at 12.25.18",
     "caption": ""
    },
@@ -108,7 +108,7 @@ window.SITE = {
    "lead": "Dit is mijn persoonlijke en professionele portfolio, los van mijn schoolopdrachten.",
    "cover": {
     "type": "image",
-    "src": "images/e870890bc737da4206a36c22c3207a84.jpg",
+    "src": "e870890bc737da4206a36c22c3207a84.jpg",
     "alt": "IMG_5756",
     "caption": ""
    },
@@ -126,7 +126,7 @@ window.SITE = {
    "subtitle": "Flex Noodles Sport Edition",
    "hero": {
     "type": "image",
-    "src": "images/d03a441e86bd78e2fd6a600e2db2f1cc.jpg",
+    "src": "d03a441e86bd78e2fd6a600e2db2f1cc.jpg",
     "alt": "IMG_5360",
     "caption": ""
    },
@@ -137,7 +137,7 @@ window.SITE = {
    "media": [
     {
      "type": "image",
-     "src": "images/077b8dd279c83cc3e1dab7f953166c59.png",
+     "src": "077b8dd279c83cc3e1dab7f953166c59.png",
      "alt": "Scherm­afbeelding 2026-12-12 om 20.28.49",
      "caption": ""
     }
@@ -177,7 +177,7 @@ window.SITE = {
    "subtitle": "De invloed van AI op mediamakers",
    "hero": {
     "type": "image",
-    "src": "images/293e1def95e7d8c718fd95b0a212d6ed.jpg",
+    "src": "293e1def95e7d8c718fd95b0a212d6ed.jpg",
     "alt": "f3ea50b9-828f-43b3-b93c-a2d7634bf197",
     "caption": ""
    },
@@ -298,7 +298,7 @@ window.SITE = {
    "subtitle": "INSOMNIA",
    "hero": {
     "type": "image",
-    "src": "images/5dd33f3285083f778c1e678be4ec7fee.jpg",
+    "src": "5dd33f3285083f778c1e678be4ec7fee.jpg",
     "alt": "PHOTO-2026-10-15-13-48-18",
     "caption": ""
    },
@@ -371,7 +371,7 @@ window.SITE = {
    "subtitle": "Haal jij de race?",
    "hero": {
     "type": "image",
-    "src": "images/75de84cdd1945c30a4f507316a122f7e.png",
+    "src": "75de84cdd1945c30a4f507316a122f7e.png",
     "alt": "Scherm­afbeelding 2026-12-14 om 17.22.56",
     "caption": ""
    },
@@ -430,7 +430,7 @@ window.SITE = {
    "subtitle": "Nightshift",
    "hero": {
     "type": "image",
-    "src": "images/45ac2ed1cb7df6a0aa622a82b3ad6839.png",
+    "src": "45ac2ed1cb7df6a0aa622a82b3ad6839.png",
     "alt": "Scherm­afbeelding 2026-12-07 om 13.21.29",
     "caption": ""
    },
@@ -524,110 +524,110 @@ window.SITE = {
    "description": "Sportfotografie, onder andere bij TOP Oss en VESTA'19.",
    "cover": {
     "type": "image",
-    "src": "images/09e640567d2930877b7eb2086084deea.jpg",
+    "src": "09e640567d2930877b7eb2086084deea.jpg",
     "alt": "De Graafschap - TOP Oss-097",
     "caption": ""
    },
    "media": [
     {
      "type": "image",
-     "src": "images/6a71d4f41f8851028fba64de6e333c9c.jpg",
+     "src": "6a71d4f41f8851028fba64de6e333c9c.jpg",
      "alt": "GAE - TOP-187",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/5cd00f09285a79a9323bfcb10108ccbb.jpg",
+     "src": "5cd00f09285a79a9323bfcb10108ccbb.jpg",
      "alt": "GAE - TOP-001",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/69c20d88bb02583375e0c80aedbe052c.jpg",
+     "src": "69c20d88bb02583375e0c80aedbe052c.jpg",
      "alt": "GAE - TOP-002",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/b9f01af8c35ccccdcc173408cd2b2ddb.jpg",
+     "src": "b9f01af8c35ccccdcc173408cd2b2ddb.jpg",
      "alt": "GAE - TOP-003",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/fda5898fd47caed7aa896fbcd72c6ff1.jpg",
+     "src": "fda5898fd47caed7aa896fbcd72c6ff1.jpg",
      "alt": "GAE - TOP-004",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/f7e5ceff87413f254d7e14311bdcb3d7.jpg",
+     "src": "f7e5ceff87413f254d7e14311bdcb3d7.jpg",
      "alt": "TOP Oss - Almere City-001",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/c2272ac31667c623e6b87a8c355e97de.jpg",
+     "src": "c2272ac31667c623e6b87a8c355e97de.jpg",
      "alt": "TOP Oss - Almere City-002",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/690d7794669fa7339594eddbcec87cd8.jpg",
+     "src": "690d7794669fa7339594eddbcec87cd8.jpg",
      "alt": "TOP Oss - RKC Waalwijk-128",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/e8433c731452fbb1d63395722b1a2a83.jpg",
+     "src": "e8433c731452fbb1d63395722b1a2a83.jpg",
      "alt": "TOP Oss -n Roda JC-114",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/b32cdcd67b49e281b8ff0103196941c6.jpg",
+     "src": "b32cdcd67b49e281b8ff0103196941c6.jpg",
      "alt": "De Graafschap - TOP Oss-069",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/b7212d2612aadf1f16936141a2f8025a.jpg",
+     "src": "b7212d2612aadf1f16936141a2f8025a.jpg",
      "alt": "GAE - TOP-009",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/334a6fa483ba292d58437f81d2714a69.jpg",
+     "src": "334a6fa483ba292d58437f81d2714a69.jpg",
      "alt": "De Graafschap - TOP Oss-074",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/fb58284843fb9c5480322aa9d1b78174.jpg",
+     "src": "fb58284843fb9c5480322aa9d1b78174.jpg",
      "alt": "TOP Oss - Almere City-003",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/b123dd8f91a536fdf19c59adb48e52ed.jpg",
+     "src": "b123dd8f91a536fdf19c59adb48e52ed.jpg",
      "alt": "De Graafschap - TOP Oss-205",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/91be30477095093d0cf9c63a473d0d97.jpg",
+     "src": "91be30477095093d0cf9c63a473d0d97.jpg",
      "alt": "TOP Oss -n Roda JC-089",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/70cb7d17b5be9ffa58f95379d8d23007.jpg",
+     "src": "70cb7d17b5be9ffa58f95379d8d23007.jpg",
      "alt": "TOP Oss -n Roda JC-071",
      "caption": ""
     },
     {
      "type": "image",
-     "src": "images/d312f151dc15dd326d5524fe5de25f28.jpg",
+     "src": "d312f151dc15dd326d5524fe5de25f28.jpg",
      "alt": "TOP Oss -n Roda JC-025",
      "caption": ""
     }
@@ -639,7 +639,7 @@ window.SITE = {
    "description": "Concerten en evenementen.",
    "cover": {
     "type": "image",
-    "src": "images/cf89f4c5acf80ecfd31a11c012661822.jpg",
+    "src": "cf89f4c5acf80ecfd31a11c012661822.jpg",
     "alt": "DSC02840",
     "caption": ""
    },
@@ -651,7 +651,7 @@ window.SITE = {
    "description": "Portretten en presskits voor dj's en artiesten.",
    "cover": {
     "type": "image",
-    "src": "images/5239685b85b53a7c8fce9b2ff1bcf0ed.jpg",
+    "src": "5239685b85b53a7c8fce9b2ff1bcf0ed.jpg",
     "alt": "DSC05756",
     "caption": ""
    },
@@ -663,7 +663,7 @@ window.SITE = {
    "description": "Mijn eigen videoprojecten.",
    "cover": {
     "type": "image",
-    "src": "images/1aaa75313bfb0986f62983e2c3ab20a2.jpg",
+    "src": "1aaa75313bfb0986f62983e2c3ab20a2.jpg",
     "alt": "IMG_5616",
     "caption": ""
    },
