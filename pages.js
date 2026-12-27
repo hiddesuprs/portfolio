@@ -91,12 +91,17 @@
       Section(title, content),
       h('div', { class: 'sec-media' }, Gallery(media, label || 'Beeld volgt')));
     const nodes = [];
+    const empty = (m, t) => Array.isArray(m) && !m.length && !(t || []).length && !S.showPlaceholders;
+    if (empty(b.media, b.text) && !(b.steps || []).length) return nodes;
     if (Array.isArray(b.media)) nodes.push(withMedia(b.title, body, b.media, b.mediaLabel));
     else nodes.push(Section(b.title, body));
     (b.steps || []).forEach((st, i) => {
       const t = (i + 1) + '. ' + st.title;
-      if (Array.isArray(st.media)) nodes.push(withMedia(t, Paras([st.text]), st.media, st.mediaLabel));
-      else nodes.push(Section(t, Paras([st.text])));
+      if (empty(st.media, [st.text])) return;
+      const stText = [Paras(String(st.text || '').split(/\n\s*\n/).filter(Boolean)), (st.list || []).length ? h('ul', { class: 'list' }, st.list.map((li) => h('li', null, li))) : null];
+      if (Array.isArray(st.media) && (st.media.length || S.showPlaceholders)) nodes.push(Section(t, [h('div', { class: 'side-text' }, stText), h('div', { class: 'side-media' }, Gallery(st.media, st.mediaLabel))], { body: 'side-split' }));
+      else if (Array.isArray(st.media)) nodes.push(withMedia(t, stText, st.media, st.mediaLabel));
+      else nodes.push(Section(t, stText));
     });
     return nodes;
   }
@@ -144,7 +149,8 @@
       ]));
     }
     if ((p.reflection && p.reflection.length) || p.reflectionVideo) {
-      out.append(Section('Reflectie', [Paras(p.reflection), p.reflectionVideo ? h('div', { class: 'refl-video' }, Media(p.reflectionVideo)) : null]));
+      out.append(Section('Reflectie', [h('div', { class: 'refl-text' }, Paras(p.reflection)), p.reflectionVideo ? h('div', { class: 'refl-video' }, Media(p.reflectionVideo)) : null],
+        { body: p.reflectionVideo ? 'refl-split' : '' }));
     }
 
     out.append(PrevNext(chainOf(path), path));
@@ -162,7 +168,15 @@
         p.description ? h('p', { class: 'page-sub' }, p.description) : null),
       SubNav(section, path));
 
-    const hasProjects = (p.projects || []).length;
+    const folders = (p.projects || []).filter((pr) => pr.folder);
+    const plain = (p.projects || []).filter((pr) => !pr.folder);
+    if (folders.length) {
+      out.append(h('div', { class: 'cards folders' }, folders.map((f) => Card({
+        path: path + '/' + f.id, title: f.title, text: f.text,
+        cover: f.cover || (f.media || []).find((m) => m.type === 'image') || null
+      }))));
+    }
+    const hasProjects = plain.length || folders.length;
     if ((p.media || []).length || !hasProjects) out.append(h('div', { class: 'gallery-block' }, Gallery(p.media, 'Foto’s en video’s volgen')));
     /* Project dat gekoppeld is aan een andere pagina: de video's daar worden hier automatisch getoond */
     const linkedMedia = (src) => {
@@ -175,7 +189,7 @@
       }));
       return out2;
     };
-    (p.projects || []).forEach((pr) => {
+    plain.forEach((pr) => {
       out.append(h('div', { class: 'experiment' },
         Section(pr.title, [
           Paras(pr.text ? [pr.text] : []),
@@ -184,6 +198,19 @@
         h('div', { class: 'sec-media' }, Gallery(pr.source ? linkedMedia(pr.source) : pr.media, 'Beeld volgt'))));
     });
     out.append(PrevNext(chainOf(path), path));
+    return out;
+  }
+
+  /* ----- Mapje binnen een categorie ----- */
+  function Folder(catPath, f) {
+    const cat = S.pages[catPath];
+    const out = h('div', { class: 'wrap page' },
+      h('header', { class: 'page-head' },
+        h('a', { class: 'crumb', href: href(catPath) }, cat.title),
+        h('h1', { class: 'page-title' }, f.title),
+        f.text ? h('p', { class: 'page-sub' }, f.text) : null));
+    out.append(h('div', { class: 'gallery-block' }, Gallery(f.media, 'Foto’s volgen')));
+    out.append(h('p', { class: 'folder-back' }, h('a', { class: 'textlink', href: href(catPath) }, 'Terug naar ' + cat.title)));
     return out;
   }
 
@@ -234,6 +261,12 @@
     if (path === '') return { node: Home(), title: '' };
     if (path === 'about') return { node: About(), title: 'About' };
     if (path === 'contact') return { node: Contact(), title: 'Contact' };
+    const parts = path.split('/');
+    if (parts.length === 3) {
+      const cp = parts[0] + '/' + parts[1];
+      const f = S.pages[cp] && (S.pages[cp].projects || []).find((x) => x.folder && x.id === parts[2]);
+      if (f) return { node: Folder(cp, f), title: f.title };
+    }
     const sec = S.sections.find((s) => s.id === path && s.pages);
     if (sec) return { node: Overview(sec), title: sec.title };
     if (S.pages[path]) {

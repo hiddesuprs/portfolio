@@ -157,9 +157,11 @@
       return h('figure', { class: 'media media-image', 'data-rv': true }, b, m.caption ? h('figcaption', null, m.caption) : null);
     }
     if (m.type === 'link') {
-      if (!/^https?:\/\//i.test(m.url || '')) return null;
+      const isDoc = /\.pdf$/i.test(m.url || '') && !/^https?:\/\//i.test(m.url);
+      if (!isDoc && !/^https?:\/\//i.test(m.url || '')) return null;
       let host = '';
-      try { host = new URL(m.url).hostname.replace(/^www\./, ''); } catch (e) { /* laat leeg */ }
+      if (isDoc) host = 'PDF-document';
+      else { try { host = new URL(m.url).hostname.replace(/^www\./, ''); } catch (e) { /* laat leeg */ } }
       return h('figure', { class: 'media media-link', 'data-rv': true },
         h('a', { href: m.url, target: '_blank', rel: 'noopener' },
           h('span', { class: 'ml-title' }, m.caption || 'Bekijk de video'),
@@ -224,7 +226,7 @@
     opts = opts || {};
     return h('section', { class: 'sec' + (opts.full ? ' sec-full' : ''), 'data-rv': true },
       h('h2', { class: 'sec-label' }, label),
-      h('div', { class: 'sec-body' }, content));
+      h('div', { class: 'sec-body' + (opts.body ? ' ' + opts.body : '') }, content));
   }
   const Paras = (arr) => (arr || []).map((t) => h('p', null, t));
 
