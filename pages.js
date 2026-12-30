@@ -59,7 +59,7 @@
 
     const about = h('section', { class: 'band' },
       h('div', { class: 'wrap band-in' },
-        h('h2', { class: 'band-title', 'data-rv': true }, 'Maker, student, allround creative.'),
+        h('h2', { class: 'band-title', 'data-rv': true }, 'Fotograaf, videograaf en student aan de HKU.'),
         h('div', { class: 'band-body', 'data-rv': true },
           h('p', null, (S.about.paragraphs[2] || S.about.paragraphs[0] || '')),
           h('p', { class: 'links' },
